@@ -1,1 +1,1 @@
-# Hello, World! (версия из ветки main)
+# Hello, World!
